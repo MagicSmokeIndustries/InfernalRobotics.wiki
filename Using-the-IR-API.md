@@ -18,7 +18,7 @@ namespace InfernalRobotics.API
 ```
 Don't forget to add a `using` statement to the top of your code to use your namespace
 
-In the Start Method of your Monobehaviour (or anytime after that) Initialise the wrapper. ie. you need to do this after KSP has awaken all the DLLs, if you try and Init the wrapper in the Awake method then the alphabetical order of loading may cause a failure
+In the Start Method of your Monobehaviour (or anytime after that) initialize the wrapper.You need to do this after KSP has awaken all the DLLs, if you try and Init the wrapper in the Awake method then the alphabetical order of loading may cause a failure
 ```c#
 internal override void Start()
 {
