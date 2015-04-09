@@ -67,6 +67,7 @@ Represents a single servo. Does not differentiate between rotating and translati
 * float **MinPosition** - minimum position of the servo as tweaked by user in the UI
 * float **MaxPosition** - maximum position of the servo as tweaked by user in the UI
 * float **ConfigSpeed** - speed of the servo as designed by part creator
+* float **CurrentSpeed** - current speed at which the servo is moving, usable only in-Flight
 * float **Speed** - current speed multiplier set by user in the UI
 * float **Acceleration** - current speed multiplier set by user in the UI
   
