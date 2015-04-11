@@ -4,6 +4,7 @@ One of the major extensions to Infernal Robotics introduced in version 0.20 was 
 
 ###Implementation 
 To access the API from your plugin you need to add the IRWrapper.cs file to your project
+https://github.com/MagicSmokeIndustries/InfernalRobotics/blob/master/InfernalRobotics/InfernalRobotics/API/IRWrapper.cs
 
 Edit the Namespace definition at the top of the IRWrapper you have added to be specific to your plugin
 ```c#
