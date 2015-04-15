@@ -39,16 +39,16 @@ Our API provides the following wrapper objects to help you interact with IR:
 
 #### IRController
   Main instance of IRAPI. Provides access to 
-* readonly List<IRControlGroup> **ServoGroups** - basically a List of **IRControlGroup** objects.
+* readonly List<IRControlGroup> **ServoGroups** - basically a List of objects implementing **IControlGroup** interface.
 
-#### IRControlGroup
+#### IControlGroup
   This is a simplified representation of Servo Groups as you see them in the IR UI. It has the following properties:
 * string **Name** - The name of the group, cannot be empty.
 * float **Speed** - speed multiplier the user set for this group int he UI
 * bool **Expanded** - whether this group is expanded or collapsed in IR UI
 * string **ForwardKey** - a key user assigned to be the Forward Key
 * string **ReverseKey** - a key user assigned to be the Reverse Key
-* readonly List<IRServo> **Servos** - a list of **IRServo** objects, representing each servo.
+* readonly List<IServo> **Servos** - a list of **IServo** objects, representing each servo in the group.
 
 It also implements the following methods to operate groups of servos, names are self-explanatory.
 * void **MoveRight()**
@@ -58,7 +58,7 @@ It also implements the following methods to operate groups of servos, names are 
 * void **MovePrevPreset()**
 * void **Stop()**
 
-#### IRServo
+#### IServo
 Represents a single servo. Does not differentiate between rotating and translating servos. Provides access to the following properties:
 * string **Name** - The name of the servo, cannot be empty.
 * setonly **Highlight** - Can only be set. Set to true to highlight the servo part on the ship. Don't forget to set to false when you no longer need it.
@@ -86,10 +86,10 @@ It also implements the following methods to individual servo, names are self-exp
 Below are some example code snippets from our first addon utilizing the API - [IR Sequencer](https://github.com/MagicSmokeIndustries/IR-Sequencer)
 
 ```c#
-  var allServos = new List<IRWrapper.IRAPI.IRServo>();
+  var allServos = new List<IRWrapper.IServo>();
        if (currentMode == 0) 
        {
-           foreach (IRWrapper.IRAPI.IRControlGroup g in IRWrapper.IRController.ServoGroups) 
+           foreach (IRWrapper.IControlGroup g in IRWrapper.IRController.ServoGroups) 
            {
                allServos.AddRange (g.Servos);
            }
