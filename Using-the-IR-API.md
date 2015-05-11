@@ -61,7 +61,7 @@ It also implements the following methods to operate groups of servos, names are 
 #### IServo
 Represents a single servo. Does not differentiate between rotating and translating servos. Provides access to the following properties:
 * string **Name** - The name of the servo, cannot be empty.
-* readonly uint **UID** - Unique Identifer of the servo (part.flightID).
+* readonly uint **UID** - Unique Identifer of the servo (within this vessel, not globally unique).
 * setonly **Highlight** - Can only be set. Set to true to highlight the servo part on the ship. Don't forget to set to false when you no longer need it.
 * readonly float **Position** - position of the servo in external representation (i.e. inverted servos display this differently)
 * readonly float **MinConfigPosition** - minimum possible position of the servo as designed by part creator
