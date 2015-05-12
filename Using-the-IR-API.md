@@ -72,6 +72,10 @@ Represents a single servo. Does not differentiate between rotating and translati
 * float **CurrentSpeed** - current speed at which the servo is moving, usable only in-Flight
 * float **Speed** - current speed multiplier set by user in the UI
 * float **Acceleration** - current speed multiplier set by user in the UI
+* readonly bool **IsMoving** - True is servo is moving
+* readonly bool **IsFreeMoving** - True is servo is uncontrollable (example - docking washer).
+* bool **IsAxisInverted** - Servo's inverted status. True if servo's axis is inverted.
+* bool **IsLocked** - Servo's locked status. True if servo is locked.
   
 It also implements the following methods to individual servo, names are self-explanatory.
 * void **MoveRight()**
