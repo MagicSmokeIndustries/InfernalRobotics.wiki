@@ -4,8 +4,7 @@ This pack allows you to add moving parts with controls that you can use to attac
 
 ### Using Infernal Robotics
 
-HERE GOES THE VIDEO
-
+[![KSP Mods - Infernal Robotics](http://img.youtube.com/vi/Dp7E0yaOPsA/0.jpg)](http://www.youtube.com/watch?v=Dp7E0yaOPsA)
 
 ### Creating your own Robotic Parts
 
